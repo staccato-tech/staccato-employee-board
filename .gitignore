@@ -10,3 +10,4 @@ __pycache__/
 !.env.example
 assets/photos/
 assets/photos-rendered/
+.m365_photo_state.json

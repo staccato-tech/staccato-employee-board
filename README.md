@@ -88,6 +88,16 @@ Other commands:
 - `uv run python -m unittest discover -s scripts -p 'test_*.py'` runs the photo tests.
 - `uv run scripts/localize_photos.py` downloads photos still on the old WordPress site into `assets/photos/`. Run `sync_photos.py push` afterwards.
 
+### Microsoft 365 profile photos
+
+`scripts/sync_m365_photos.py` sets each person's Outlook/Teams photo to their board headshot. It needs an Entra app with the Graph application permission `User.ReadWrite.All`, with the IDs in `.env` (see `.env.example`).
+
+    uv run python scripts/sync_m365_photos.py                                  # preview the matches
+    uv run python scripts/sync_m365_photos.py --names "Buck Pierson" --write   # one person
+    uv run python scripts/sync_m365_photos.py --write                          # everyone
+
+Re-runs only send new or changed photos. Fix name mismatches in `data/m365_aliases.json`.
+
 ### Veterans Day
 
 During the week of Veterans Day (Monday through Saturday of the week that includes November 11), the Anniversaries and Welcome Aboard/Birthday panels are replaced by a green "Thank You, Veterans" panel. It lists everyone with a veteran status, with their photo, branch and branch seal, and rotates pages if they don't all fit. To preview it on any day, add `?veteransday=1` to the URL.

@@ -14,8 +14,9 @@ User.ReadWrite.All (admin consented) and these lines in .env:
     M365_CLIENT_SECRET=<client secret value>
 
 How it works
-  * Employees are matched to Microsoft 365 accounts by display name, then first +
-    last name. Nicknames go in data/m365_aliases.json ("Board Name": "user@domain").
+  * Only accounts in staccato2011.com, staccatovegas.com and staccatoranch.com are
+    used. Employees are matched by display name, then first + last name, then
+    firstname.lastname@ one of those domains. Nicknames go in data/m365_aliases.json ("Board Name": "user@domain").
     Disabled accounts are ignored. Anyone unmatched or matching more than one
     account is listed and skipped.
   * The photo comes from assets/photos/ if it's on this Mac, otherwise from the
@@ -34,6 +35,7 @@ ALIASES = ROOT / 'data/m365_aliases.json'
 STATE = ROOT / '.m365_photo_state.json'
 GRAPH = 'https://graph.microsoft.com/v1.0'
 SIZE = 648
+DOMAINS = ('staccato2011.com', 'staccatovegas.com', 'staccatoranch.com')   # accounts are firstname.lastname@ one of these
 
 
 def norm(s):
@@ -89,7 +91,8 @@ def list_users(token):
         if status != 200:
             sys.exit(f'Could not list Microsoft 365 users ({status}). Check that the app has User.ReadWrite.All with admin consent.')
         page = json.loads(body)
-        users += [u for u in page['value'] if u.get('accountEnabled')]
+        users += [u for u in page['value'] if u.get('accountEnabled')
+                  and any((u.get(k) or '').lower().endswith('@' + d) for k in ('userPrincipalName', 'mail') for d in DOMAINS)]
         url = page.get('@odata.nextLink')
     return users
 
@@ -112,6 +115,13 @@ def match(employees, users, aliases):
             out.append((e, [u] if u else [])); continue
         key = ' '.join(norm(e['name']))
         cands = by_display.get(key) or by_first_last.get(key) or []
+        if not cands:   # firstname.lastname@ one of the Staccato domains
+            parts = norm(e['name'])
+            if len(parts) >= 2:
+                locals_ = {parts[0] + '.' + parts[-1], parts[0] + '.' + ''.join(parts[1:])}
+                cands = [u for u in users
+                         if any((u.get(k) or '').lower().split('@')[0].replace('-', '').replace("'", '') in locals_
+                                for k in ('userPrincipalName', 'mail'))]
         if not cands:   # "Ricky Shanline" vs "Richard Shanline": same last name, same first initial, only one
             parts = norm(e['name'])
             if len(parts) >= 2:

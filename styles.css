@@ -168,6 +168,8 @@ main { padding: 24px clamp(16px, 3vw, 40px) calc(var(--ticker-h) + 24px); }
 .svc-marines    { background: #b0171f; }  /* red */
 .svc-coastguard { background: #e0661f; }  /* orange */
 .svc-other      { background: rgba(0, 13, 31, .72); }
+.awards { flex-basis: 100%; display: flex; gap: 6px; margin-top: 2px; }
+.award { width: 52px; height: auto; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .55)); }
 .badge-bday { background: #c2185b; border-color: transparent; }
 .card.is-featured { outline: 2px solid var(--gold); outline-offset: -2px; }
 
@@ -283,6 +285,7 @@ body.tv .view-board { height: 100%; min-height: 0; }
   .card { min-height: 200px; }
   .badge { font-size: 10px; padding: 3px 7px; }
   .badges { gap: 5px; }
+  .award { width: 40px; }
   .card-mono span { font-size: 36px; margin-bottom: 45%; }
   .ticker-label span { display: none; }
 }

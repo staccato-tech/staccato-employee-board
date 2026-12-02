@@ -63,6 +63,17 @@
   const isBirthdayToday = e => !!e.birthday && e.birthday === MMDD(TODAY);
   const bdayLabel = mmdd => new Date(2000, +mmdd.slice(0, 2) - 1, +mmdd.slice(3)).toLocaleDateString([], { month: 'short', day: 'numeric' });
 
+  // Award badges, shown on the card just under the tenure badge.
+  // Set "awards": ["chairman"] / ["ceo"] / ["chairman", "ceo"] on an employee in data/employees.json.
+  const AWARDS = {
+    chairman: { label: "Chairman's Award", img: 'assets/awards/award-chairman.png' },
+    ceo:      { label: 'CEO Award',        img: 'assets/awards/award-ceo.png' },
+  };
+  const awardsHTML = e => {
+    const list = (e.awards || []).map(a => AWARDS[String(a).toLowerCase()]).filter(Boolean);
+    return list.length ? `<div class="awards">${list.map(a => `<img class="award" src="${a.img}" alt="${esc(a.label)}" title="${esc(a.label)}">`).join('')}</div>` : '';
+  };
+
   function cardHTML(e, i, inDirectory = false) {
     const t = tenure(e.hireDate);
     const svc = e.service && (SERVICE[e.service] || { label: e.service, icon: 'i-medal', cls: 'other' });
@@ -76,6 +87,7 @@
           ${t ? `<span class="badge badge-tenure" data-band="${band(t)}">${esc(tenureLabel(t))}</span>` : ''}
           ${svc ? `<span class="badge badge-service svc-${svc.cls}">${svc.logo ? `<img class="badge-logo" src="${esc(svc.logo)}" alt="">` : icon(svc.icon)}${esc(svc.label)}</span>` : ''}
           ${isBirthdayToday(e) ? `<span class="badge badge-bday">${icon('i-cake')}Happy Birthday</span>` : ''}
+          ${awardsHTML(e)}
         </div>
         <div class="card-body">
           <h3 class="card-name">${esc(e.name)}</h3>

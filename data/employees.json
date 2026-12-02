@@ -22,17 +22,6 @@
   "birthday": "08-31"
  },
  {
-  "id": 900072,
-  "name": "Donald Williams",
-  "title": "SR VP of Quality and Safety",
-  "department": "",
-  "hireDate": "2026-09-28",
-  "photo": "assets/photos/900072-202611.jpg",
-  "service": null,
-  "featured": false,
-  "birthday": "07-22"
- },
- {
   "id": 900055,
   "name": "Johnny Saeed",
   "title": "Ranch Technician",
@@ -1802,17 +1791,6 @@
   "service": null,
   "featured": false,
   "birthday": "08-17"
- },
- {
-  "id": 160,
-  "name": "Peter Chen",
-  "title": "Chief Financial Officer",
-  "department": "Accounting",
-  "hireDate": "2023-07-17",
-  "photo": "assets/photos/160.jpg",
-  "service": null,
-  "featured": false,
-  "birthday": "07-09"
  },
  {
   "id": 159,

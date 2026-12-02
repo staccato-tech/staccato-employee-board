@@ -64,14 +64,22 @@
   const bdayLabel = mmdd => new Date(2000, +mmdd.slice(0, 2) - 1, +mmdd.slice(3)).toLocaleDateString([], { month: 'short', day: 'numeric' });
 
   // Award badges, shown on the card just under the tenure badge.
-  // Set "awards": ["chairman"] / ["ceo"] / ["chairman", "ceo"] on an employee in data/employees.json.
+  // In data/employees.json: "awards": {"ceo": 3, "chairman": 1}  (a list like ["ceo"] also works).
+  // More than one win shows a "x3" tag on the shield.
   const AWARDS = {
     chairman: { label: "Chairman's Award", img: 'assets/awards/award-chairman.png' },
     ceo:      { label: 'CEO Award',        img: 'assets/awards/award-ceo.png' },
   };
   const awardsHTML = e => {
-    const list = (e.awards || []).map(a => AWARDS[String(a).toLowerCase()]).filter(Boolean);
-    return list.length ? `<div class="awards">${list.map(a => `<img class="award" src="${a.img}" alt="${esc(a.label)}" title="${esc(a.label)}">`).join('')}</div>` : '';
+    let counts = e.awards || {};
+    if (Array.isArray(counts)) counts = counts.reduce((m, k) => (m[k] = (m[k] || 0) + 1, m), {});
+    const list = Object.keys(AWARDS).filter(k => counts[k] > 0)
+      .map(k => ({ ...AWARDS[k], n: Number(counts[k]) }));
+    if (!list.length) return '';
+    return `<div class="awards">${list.map(a => {
+      const label = a.n > 1 ? `${a.label} x${a.n}` : a.label;
+      return `<span class="award" title="${esc(label)}"><img src="${a.img}" alt="${esc(label)}">${a.n > 1 ? `<b>x${a.n}</b>` : ''}</span>`;
+    }).join('')}</div>`;
   };
 
   function cardHTML(e, i, inDirectory = false) {

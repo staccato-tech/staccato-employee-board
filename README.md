@@ -19,7 +19,7 @@ All content lives in two JSON files:
   - `birthday` is month and day only, never the year. It shows on Directory cards, adds a Happy Birthday badge on the day, and feeds the Today's Birthdays panel
   - `service` sets the veteran badge: `Army`, `Navy`, `Air Force`, `Marines`, `Coast Guard`, `Space Force`, `Military`, `Law Enforcement`, `Emergency Services`
   - Each branch badge has its own color, set by the `.svc-*` classes in `styles.css`. Branch seals live in `assets/branches/` and are set with `logo` in the `SERVICE` table at the top of `app.js`
-  - `awards`: optional list, `"chairman"` and/or `"ceo"`. Shows the Chairman's Award or CEO Award shield under the tenure badge
+  - `awards`: optional, e.g. `{"ceo": 3, "chairman": 1}`. Shows the CEO Award / Chairman's Award shield under the tenure badge, with an "x3" tag for multiple wins
   - Tenure and anniversaries are calculated automatically from `hireDate`
   - Employees with no `photo` get a monogram card
 - `data/bulletins.json`: `title, type, expires, html`

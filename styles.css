@@ -169,7 +169,10 @@ main { padding: 24px clamp(16px, 3vw, 40px) calc(var(--ticker-h) + 24px); }
 .svc-coastguard { background: #e0661f; }  /* orange */
 .svc-other      { background: rgba(0, 13, 31, .72); }
 .awards { flex-basis: 100%; display: flex; gap: 6px; margin-top: 2px; }
-.award { width: 52px; height: auto; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .55)); }
+.award { position: relative; width: 52px; display: block; }
+.award img { width: 100%; height: auto; display: block; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .55)); }
+.award b { position: absolute; right: -6px; bottom: 2px; min-width: 22px; padding: 2px 5px; border-radius: 999px;
+  background: #fff; color: #001a38; font-size: 11px; font-weight: 800; line-height: 1.1; text-align: center; box-shadow: 0 1px 4px rgba(0, 0, 0, .5); }
 .badge-bday { background: #c2185b; border-color: transparent; }
 .card.is-featured { outline: 2px solid var(--gold); outline-offset: -2px; }
 

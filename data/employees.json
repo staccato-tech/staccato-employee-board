@@ -943,7 +943,10 @@
   "photo": "assets/photos/314.jpg",
   "service": "Army",
   "featured": false,
-  "birthday": "10-07"
+  "birthday": "10-07",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 900049,
@@ -1064,7 +1067,10 @@
   "photo": "assets/photos/293.png",
   "service": null,
   "featured": false,
-  "birthday": "12-10"
+  "birthday": "12-10",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 900012,
@@ -1097,7 +1103,10 @@
   "photo": "assets/photos/289.jpg",
   "service": null,
   "featured": false,
-  "birthday": "09-05"
+  "birthday": "09-05",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 285,
@@ -1361,7 +1370,10 @@
   "photo": "assets/photos/348.jpg",
   "service": null,
   "featured": false,
-  "birthday": "10-29"
+  "birthday": "10-29",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 230,
@@ -1471,7 +1483,10 @@
   "photo": "assets/photos/214.jpg",
   "service": null,
   "featured": false,
-  "birthday": "05-29"
+  "birthday": "05-29",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 215,
@@ -1493,7 +1508,10 @@
   "photo": "assets/photos/223.jpg",
   "service": null,
   "featured": false,
-  "birthday": "04-21"
+  "birthday": "04-21",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 210,
@@ -1636,7 +1654,10 @@
   "photo": "assets/photos/192.jpg",
   "service": null,
   "featured": false,
-  "birthday": "02-06"
+  "birthday": "02-06",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 279,
@@ -1691,7 +1712,10 @@
   "photo": "assets/photos/186.jpg",
   "service": null,
   "featured": false,
-  "birthday": "11-30"
+  "birthday": "11-30",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 183,
@@ -1768,7 +1792,10 @@
   "photo": "assets/photos/176.jpg",
   "service": "Army",
   "featured": false,
-  "birthday": "06-25"
+  "birthday": "06-25",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 173,
@@ -1933,7 +1960,10 @@
   "photo": "assets/photos/203.jpg",
   "service": null,
   "featured": false,
-  "birthday": "03-11"
+  "birthday": "03-11",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 191,
@@ -1988,7 +2018,10 @@
   "photo": "assets/photos/138.jpg",
   "service": null,
   "featured": false,
-  "birthday": "08-15"
+  "birthday": "08-15",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 137,
@@ -2010,7 +2043,10 @@
   "photo": "assets/photos/143-202611.jpg",
   "service": null,
   "featured": false,
-  "birthday": "02-11"
+  "birthday": "02-11",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 149,
@@ -2087,7 +2123,10 @@
   "photo": "assets/photos/126.jpg",
   "service": null,
   "featured": false,
-  "birthday": "08-17"
+  "birthday": "08-17",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 123,
@@ -2142,7 +2181,10 @@
   "photo": "assets/photos/119.jpg",
   "service": null,
   "featured": false,
-  "birthday": "02-09"
+  "birthday": "02-09",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 115,
@@ -2164,7 +2206,10 @@
   "photo": "assets/photos/114.jpg",
   "service": null,
   "featured": false,
-  "birthday": "01-10"
+  "birthday": "01-10",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 113,
@@ -2186,7 +2231,10 @@
   "photo": "assets/photos/106.jpg",
   "service": "Marines",
   "featured": false,
-  "birthday": "07-13"
+  "birthday": "07-13",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 111,
@@ -2219,7 +2267,10 @@
   "photo": "assets/photos/109.jpg",
   "service": null,
   "featured": false,
-  "birthday": "06-22"
+  "birthday": "06-22",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 104,
@@ -2307,7 +2358,10 @@
   "photo": "assets/photos/89.jpg",
   "service": null,
   "featured": false,
-  "birthday": "06-20"
+  "birthday": "06-20",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 900063,
@@ -2329,7 +2383,10 @@
   "photo": "assets/photos/86.jpg",
   "service": null,
   "featured": false,
-  "birthday": "06-18"
+  "birthday": "06-18",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 73,
@@ -2362,7 +2419,10 @@
   "photo": "assets/photos/79.jpg",
   "service": null,
   "featured": false,
-  "birthday": "06-23"
+  "birthday": "06-23",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 82,
@@ -2373,7 +2433,10 @@
   "photo": "assets/photos/82.jpg",
   "service": null,
   "featured": false,
-  "birthday": "01-06"
+  "birthday": "01-06",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 81,
@@ -2406,7 +2469,10 @@
   "photo": "assets/photos/75.jpg",
   "service": null,
   "featured": false,
-  "birthday": "09-21"
+  "birthday": "09-21",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 74,
@@ -2450,7 +2516,10 @@
   "photo": "assets/photos/70.jpg",
   "service": null,
   "featured": false,
-  "birthday": "09-03"
+  "birthday": "09-03",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 107,
@@ -2538,7 +2607,10 @@
   "photo": "assets/photos/385.jpg",
   "service": null,
   "featured": false,
-  "birthday": "07-03"
+  "birthday": "07-03",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 225,
@@ -2582,7 +2654,10 @@
   "photo": "assets/photos/395.jpg",
   "service": null,
   "featured": false,
-  "birthday": "10-22"
+  "birthday": "10-22",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 359,
@@ -2659,7 +2734,10 @@
   "photo": "assets/photos/398-202611.jpg",
   "service": "Marines",
   "featured": false,
-  "birthday": "03-01"
+  "birthday": "03-01",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 900067,
@@ -2681,7 +2759,10 @@
   "photo": "assets/photos/389.jpg",
   "service": "Army",
   "featured": false,
-  "birthday": "12-12"
+  "birthday": "12-12",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 369,
@@ -2692,7 +2773,10 @@
   "photo": "assets/photos/369-202611.jpg",
   "service": "Marines",
   "featured": false,
-  "birthday": "08-26"
+  "birthday": "08-26",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 900052,
@@ -2758,7 +2842,10 @@
   "photo": "assets/photos/392.jpg",
   "service": null,
   "featured": false,
-  "birthday": "05-05"
+  "birthday": "05-05",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 390,
@@ -2791,7 +2878,10 @@
   "photo": "assets/photos/380.png",
   "service": null,
   "featured": false,
-  "birthday": "01-17"
+  "birthday": "01-17",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 362,
@@ -2879,7 +2969,10 @@
   "photo": "assets/photos/121.jpg",
   "service": "Army",
   "featured": false,
-  "birthday": "03-04"
+  "birthday": "03-04",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 360,
@@ -2890,7 +2983,10 @@
   "photo": "assets/photos/360.jpg",
   "service": null,
   "featured": false,
-  "birthday": "01-24"
+  "birthday": "01-24",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 382,
@@ -2923,7 +3019,10 @@
   "photo": "assets/photos/365.jpg",
   "service": null,
   "featured": false,
-  "birthday": "01-03"
+  "birthday": "01-03",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 900044,
@@ -2956,7 +3055,10 @@
   "photo": "assets/photos/376.jpg",
   "service": null,
   "featured": false,
-  "birthday": "03-19"
+  "birthday": "03-19",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 386,
@@ -2967,7 +3069,10 @@
   "photo": "assets/photos/386.jpg",
   "service": null,
   "featured": false,
-  "birthday": "06-09"
+  "birthday": "06-09",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 373,
@@ -2978,7 +3083,10 @@
   "photo": "assets/photos/373-202611.jpg",
   "service": null,
   "featured": false,
-  "birthday": "07-02"
+  "birthday": "07-02",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 372,
@@ -3011,7 +3119,10 @@
   "photo": "assets/photos/352.jpg",
   "service": null,
   "featured": false,
-  "birthday": "12-27"
+  "birthday": "12-27",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 355,
@@ -3022,7 +3133,10 @@
   "photo": "assets/photos/355.jpg",
   "service": null,
   "featured": false,
-  "birthday": "02-03"
+  "birthday": "02-03",
+  "awards": [
+   "ceo"
+  ]
  },
  {
   "id": 353,
@@ -3033,6 +3147,9 @@
   "photo": "assets/photos/353.jpg",
   "service": "Army",
   "featured": false,
-  "birthday": "12-22"
+  "birthday": "12-22",
+  "awards": [
+   "ceo"
+  ]
  }
 ]

@@ -240,17 +240,6 @@
   "birthday": "07-20"
  },
  {
-  "id": 900032,
-  "name": "Logan Horner",
-  "title": "Production Specialist I",
-  "department": "",
-  "hireDate": "2026-07-27",
-  "photo": null,
-  "service": null,
-  "featured": false,
-  "birthday": "03-16"
- },
- {
   "id": 900017,
   "name": "Joseph Dalida",
   "title": "RSO/Instructor Services",
@@ -392,17 +381,6 @@
   "service": null,
   "featured": false,
   "birthday": "06-07"
- },
- {
-  "id": 900006,
-  "name": "Lindsay Branton",
-  "title": "Ecommerce Fulfillment Specialist I",
-  "department": "",
-  "hireDate": "2026-05-18",
-  "photo": "assets/photos/900006-202611.jpg",
-  "service": "Coast Guard",
-  "featured": false,
-  "birthday": "11-27"
  },
  {
   "id": 900001,
@@ -1462,17 +1440,6 @@
   "birthday": "04-17"
  },
  {
-  "id": 234,
-  "name": "Jericho Chavarria Guzman",
-  "title": "CNC Operator I",
-  "department": "",
-  "hireDate": "2024-05-13",
-  "photo": "assets/photos/234.jpg",
-  "service": null,
-  "featured": false,
-  "birthday": "08-14"
- },
- {
   "id": 348,
   "name": "Richard Jones",
   "title": "Ammo Loader I",
@@ -2243,17 +2210,6 @@
   "awards": {
    "ceo": 1
   }
- },
- {
-  "id": 123,
-  "name": "Jeffrey Barrington",
-  "title": "Lead Material Receiving Inspector",
-  "department": "Gun Shop",
-  "hireDate": "2022-07-11",
-  "photo": "assets/photos/123.jpg",
-  "service": null,
-  "featured": false,
-  "birthday": "01-06"
  },
  {
   "id": 124,
